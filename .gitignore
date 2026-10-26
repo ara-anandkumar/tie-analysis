@@ -1,0 +1,15 @@
+# environment
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# not for the public repo: copyrighted source texts and unpublished team coding
+coded_texts/
+testing_set_seen/
+testing_set_unseen/
+outputs/*.csv
+
+# my local copies of the original files
+_local_backup/
