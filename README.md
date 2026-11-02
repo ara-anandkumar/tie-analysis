@@ -64,6 +64,10 @@ Basically, I was using a *manifest content* tool (word frequency + a decision bo
 - Using genre to decide how a text gets split into units, since a song, a documentary, and a speech carry rhetoric really differently.
 - Checking everything against our human coders with precision, recall, and Krippendorff's alpha.
 
+## Notes
+
+- [10/26 meeting with Carli Lowe](notes/2026-10-26_meeting_carli_lowe.md): demo of iteration 1, what went wrong with each model, and next steps.
+
 ## Running it
 
 ```bash
