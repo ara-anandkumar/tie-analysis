@@ -1,6 +1,10 @@
-# TIE Analysis: Can a Model Code for Transformative Experience?
+# TIE Analysis (Transformative Information Encountering Project)
 
-This is my side of the **Transformative Information Encountering (TIE)** project at SJSU's Dr. Martin Luther King, Jr. Library, where I'm a UROP research assistant working with Carli V. Lowe (University Archivist).
+![Status: in progress](https://img.shields.io/badge/status-in%20progress-orange)
+
+*Can a model code for transformative experience?*
+
+This is my side of the **TIE** project at SJSU's Dr. Martin Luther King, Jr. Library, where I'm a UROP research assistant working with Carli V. Lowe (University Archivist).
 
 Our team built a qualitative codebook to identify transformative experience in media, and we've coded texts line by line across genres like musical theater, documentary, and nonfiction. I wanted to see if a model could do what we do: read a line and give it the code a human coder would.
 
@@ -63,10 +67,12 @@ Basically, I was using a *manifest content* tool (word frequency + a decision bo
 - Picking a dominant code for lines that have multiple codes, instead of duplicating rows.
 - Using genre to decide how a text gets split into units, since a song, a documentary, and a speech carry rhetoric really differently.
 - Checking everything against our human coders with precision, recall, and Krippendorff's alpha.
+- Seeing if an **LLM with chain-of-thought reasoning** can pick up on subtlety the way we do, and checking its reasoning through **negotiated agreement**.
 
 ## Notes
 
 - [10/26 meeting with Carli Lowe](notes/2026-10-26_meeting_carli_lowe.md): demo of iteration 1, what went wrong with each model, and next steps.
+- [Can an LLM catch subtlety like we do?](notes/llm_reasoning_and_negotiated_agreement.md): my plan for using chain-of-thought reasoning and negotiated agreement to test this.
 
 ## Running it
 
