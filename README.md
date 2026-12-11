@@ -8,7 +8,7 @@ This is my side of the **TIE** project at SJSU's Dr. Martin Luther King, Jr. Lib
 
 Our team built a qualitative codebook to identify transformative experience in media, and we've coded texts line by line across genres like musical theater, documentary, and nonfiction. I wanted to see if a model could do what we do: read a line and give it the code a human coder would.
 
-Short answer for iteration 1 (NGAM1) - **it couldn't, unfortunately** So, below is what I built, how it failed, and where I'm planning to take it next (NGAM2) 
+Short answer for iteration 1 (NGAM1) - **it couldn't, unfortunately**. So, below is what I built, how it failed, and where I'm planning to take it next (NGAM2) 
 
 ## The codes
 
